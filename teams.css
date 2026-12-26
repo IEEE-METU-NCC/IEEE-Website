@@ -20,3 +20,16 @@
         transform: scale(1.25);
     }
 }
+
+.foto {
+    height: 450px;
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+.fotov2 {
+    height: 800px;
+    object-fit: cover;
+    object-position: center 90%;
+    transform: scale(0.7);
+}
